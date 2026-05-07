@@ -1,0 +1,88 @@
+{
+  "settings": {
+    "location": "Santarém",
+    "minOrder": 250,
+    "whatsapp": "",
+    "heroEyebrow": "Atacado e varejo",
+    "heroTitle": "Asval Atacadista",
+    "heroDescription": "Produtos para abastecer seu comércio com preço de atacado. Atendimento direto e pedido rápido.",
+    "heroHighlights": "Preço de atacado - Entrega combinada - Pedido pelo WhatsApp",
+    "heroInterval": 7,
+    "heroHeight": 330,
+    "heroImageZoom": 100
+  },
+  "categories": [
+    {
+      "name": "Havaianas",
+      "icon": "H"
+    },
+    {
+      "name": "Cartago",
+      "icon": "C"
+    },
+    {
+      "name": "Ipanema",
+      "icon": "I"
+    },
+    {
+      "name": "Olympikus",
+      "icon": "O"
+    }
+  ],
+  "products": [
+    {
+      "id": "produto-1778187035829-ad0b4ca8aef42",
+      "name": "Sandália 39/40",
+      "category": "Havaianas",
+      "image": "assets/1778187009-44bd54b41e-763799---SANDALIAS-HAVAIANAS-TREND-VERDE-LIMAO-TAMANHO-35-36.webp",
+      "images": [
+        "assets/1778187009-44bd54b41e-763799---SANDALIAS-HAVAIANAS-TREND-VERDE-LIMAO-TAMANHO-35-36.webp"
+      ],
+      "price": 25,
+      "oldPrice": 0,
+      "unit": "unidade",
+      "minQty": 1,
+      "stock": 12,
+      "tag": "Novo",
+      "featured": true,
+      "description": "",
+      "createdAt": 1778187035829
+    },
+    {
+      "id": "produto-1778187073349-959c9b624ef6e8",
+      "name": "Havaiana 41/42",
+      "category": "Havaianas",
+      "image": "assets/1778187067-e09c4e56a1-4110850-2815-brasil-logo-0.webp",
+      "images": [
+        "assets/1778187067-e09c4e56a1-4110850-2815-brasil-logo-0.webp"
+      ],
+      "price": 20,
+      "oldPrice": 0,
+      "unit": "unidade",
+      "minQty": 1,
+      "stock": 12,
+      "tag": "Oferta",
+      "featured": true,
+      "description": "",
+      "createdAt": 1778187073349
+    },
+    {
+      "id": "produto-1778187105270-f347f0118ea4f8",
+      "name": "Havaiana 33/34",
+      "category": "Havaianas",
+      "image": "assets/1778187097-614372e1b7-61udmUeNlrL._AC_SY535.jpg",
+      "images": [
+        "assets/1778187097-614372e1b7-61udmUeNlrL._AC_SY535.jpg"
+      ],
+      "price": 15,
+      "oldPrice": 0,
+      "unit": "unidade",
+      "minQty": 1,
+      "stock": 1,
+      "tag": "Atacado",
+      "featured": false,
+      "description": "",
+      "createdAt": 1778187105270
+    }
+  ]
+}
